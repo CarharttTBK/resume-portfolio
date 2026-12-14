@@ -37,6 +37,11 @@
   /*========== z index ==========*/
   --z-tooltip: 10;
   --z-fixed: 100;
+
+  /*========== Photo frames ==========*/
+  /* Where the photo is anchored inside its frame: horizontal vertical.
+     Lower the second number (e.g. 50% 0%) to show more of the top of the photo */
+  --photo-position: 50% 15%;
 }
 
 /*========== Responsive typography ==========*/
@@ -405,6 +410,8 @@ body.dark-theme {
   width: 240px;
   height: 320px;
   object-fit: cover;
+  object-position: var(--photo-position);
+  background-color: var(--container-color);
 }
 
 .home__geometric-box {
@@ -485,6 +492,8 @@ body.dark-theme {
   width: 240px;
   height: 300px;
   object-fit: cover;
+  object-position: var(--photo-position);
+  background-color: var(--container-color);
   justify-self: center;
 }
 
