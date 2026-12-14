@@ -883,3 +883,16 @@ body.dark-theme {
     column-gap: 6rem;
   }
 }
+
+/*=============== PHOTO SIZES ===============*/
+/* Frames match your photos' proportions so nothing gets cropped.
+   home-perfil.jpg = 800x1144, about-perfil.jpg = 800x1110 */
+.home__image {
+  height: auto;
+  aspect-ratio: 800 / 1144;
+}
+
+.about__img {
+  height: auto;
+  aspect-ratio: 800 / 1110;
+}
