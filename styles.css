@@ -886,7 +886,7 @@ body.dark-theme {
 
 /*=============== PHOTO SIZES ===============*/
 /* Frames match your photos' proportions so nothing gets cropped.
-   home-perfil.jpg = 800x1144, about-perfil.jpg = 800x1110 */
+   home-fil.jpg = 800x1144, about-fil.jpg = 800x1110 */
 .home__image {
   height: auto;
   aspect-ratio: 800 / 1144;
