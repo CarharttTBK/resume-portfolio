@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+   <!--=============== FAVICON ===============-->
+   <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+
+   <!--=============== REMIXICONS ===============-->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.4.0/remixicon.css" crossorigin="">
+
+   <!--=============== CSS ===============-->
+   <link rel="stylesheet" href="assets/css/styles.css">
+
+   <title>Carlos Gabrielle R. Moñiza | Portfolio</title>
+</head>
+<body>
+   <!--==================== HEADER ====================-->
+   <header class="header" id="header">
+      <nav class="nav container">
+         <a href="#home" class="nav__logo">
+            <span class="nav__logo-circle">C</span>
+            <span class="nav__logo-name">Carlos M.</span>
+         </a>
+
+         <div class="nav__menu" id="nav-menu">
+            <div class="nav__data">
+               <span class="nav__name">Carlos</span>
+               <span class="nav__title">Menu</span>
+            </div>
+
+            <ul class="nav__list">
+               <li><a href="#home" class="nav__link active-link">Home</a></li>
+               <li><a href="#about" class="nav__link">About Me</a></li>
+               <li><a href="#skills" class="nav__link">Skills</a></li>
+               <li><a href="#projects" class="nav__link">Projects</a></li>
+               <li><a href="#contact" class="nav__link nav__link-button">Contact Me</a></li>
+            </ul>
+
+            <div class="nav__close" id="nav-close"><i class="ri-close-line"></i></div>
+         </div>
+
+         <div class="nav__actions">
+            <i class="ri-moon-line change-theme" id="theme-button" title="Toggle dark mode"></i>
+            <div class="nav__toggle" id="nav-toggle"><i class="ri-menu-fill"></i></div>
+         </div>
+      </nav>
+   </header>
+
+   <!--==================== MAIN ====================-->
+   <main class="main">
+      <!--==================== HOME ====================-->
+      <section class="home section" id="home">
+         <div class="home__container container grid">
+            <div class="home__data">
+               <h1 class="home__name">Carlos Moñiza</h1>
+               <!-- EDIT: one-line intro about you -->
+               <p class="home__description">
+                  <b>BSIT Student</b> at PUP San Pedro, interested in
+                  [your interest, e.g. web development] and building
+                  useful things with technology.
+               </p>
+               <a href="#about" class="home__scroll">
+                  <span class="home__scroll-button"><i class="ri-arrow-down-s-line"></i></span>
+                  <span class="home__scroll-text">Scroll Down</span>
+               </a>
+            </div>
+
+            <div class="home__perfil">
+               <div class="home__perfil-wrapper">
+                  <!-- EDIT: replace assets/img/home-perfil.jpg with your photo -->
+                  <img src="assets/img/home-perfil.jpg" alt="Photo of Carlos Gabrielle R. Moñiza" class="home__image">
+                  <div class="geometric-box home__geometric-box"></div>
+                  <img src="assets/img/curved-arrow.svg" alt="" class="home__arrow">
+                  <img src="assets/img/random-lines.svg" alt="" class="home__lines">
+
+                  <!-- EDIT: your social links -->
+                  <div class="home__social">
+                     <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="home__social-link" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+                     <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="home__social-link" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a>
+                     <a href="https://github.com/" target="_blank" rel="noopener" class="home__social-link" aria-label="GitHub"><i class="ri-github-fill"></i></a>
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== ABOUT ====================-->
+      <section class="about section" id="about">
+         <h2 class="section__title-1"><span>About Me.</span></h2>
+
+         <div class="about__container container grid">
+            <!-- EDIT: replace assets/img/about-perfil.jpg -->
+            <img src="assets/img/about-perfil.jpg" alt="Carlos Gabrielle R. Moñiza" class="about__img">
+
+            <div class="about__data">
+               <!-- EDIT: short bio -->
+               <p class="about__description">
+                  I'm <b>Carlos Gabrielle R. Moñiza</b>, a second-year
+                  <b>Bachelor of Science in Information Technology</b> student at the
+                  Polytechnic University of the Philippines, San Pedro.
+                  [Add one or two sentences about your goals, hobbies, or what you enjoy working on.]
+               </p>
+
+               <!-- EDIT: your skills -->
+               <p class="about__item">
+                  <b>My Skills Are:</b> HTML, CSS, JavaScript (basics),
+                  [add more skills here].
+               </p>
+
+               <div class="about__buttons">
+                  <a href="#contact" class="button">Contact Me</a>
+                  <!-- EDIT: LinkedIn or GitHub link -->
+                  <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="button__ghost" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== SKILLS & EDUCATION ====================-->
+      <section class="services section" id="skills">
+         <h2 class="section__title-2"><span>Skills &amp; Education.</span></h2>
+
+         <div class="services__container container grid">
+            <article class="services__card">
+               <i class="ri-graduation-cap-line"></i>
+               <h3 class="services__title">Education</h3>
+               <!-- EDIT: school details -->
+               <p class="services__description">
+                  BS Information Technology (2-2)<br>
+                  Polytechnic University of the Philippines, San Pedro<br>
+                  [School years, e.g. 2024 – present]
+               </p>
+            </article>
+
+            <article class="services__card">
+               <i class="ri-code-s-slash-line"></i>
+               <h3 class="services__title">Skills</h3>
+               <!-- EDIT: your skills -->
+               <p class="services__description">
+                  Web basics (HTML, CSS, JavaScript), research and documentation,
+                  [add skills such as networking, databases, or a programming language].
+               </p>
+            </article>
+
+            <article class="services__card">
+               <i class="ri-team-line"></i>
+               <h3 class="services__title">Organizations</h3>
+               <!-- EDIT: orgs, experience, or certificates -->
+               <p class="services__description">
+                  [Organization or experience name]<br>
+                  [Your role and years]<br>
+                  [Certificates or seminars attended]
+               </p>
+            </article>
+         </div>
+      </section>
+
+      <!--==================== PROJECTS ====================-->
+      <section class="projects section" id="projects">
+         <h2 class="section__title-1"><span>Projects.</span></h2>
+
+         <div class="projects__container container grid">
+            <!-- EDIT: replace project titles, descriptions, links and images (project-1.jpg to project-3.jpg) -->
+            <article class="projects__card">
+               <img src="assets/img/project-1.jpg" alt="Portfolio website preview" class="projects__img">
+               <span class="projects__subtitle">Website</span>
+               <h3 class="projects__title">Resume Portfolio Website</h3>
+               <p class="projects__description">
+                  A responsive personal portfolio with light and dark modes, built for our finals project.
+               </p>
+               <a href="https://github.com/" target="_blank" rel="noopener" class="projects__link">View <i class="ri-arrow-right-up-line"></i></a>
+            </article>
+
+            <article class="projects__card">
+               <img src="assets/img/project-2.jpg" alt="Storage setup research preview" class="projects__img">
+               <span class="projects__subtitle">Research</span>
+               <h3 class="projects__title">Storage Setup for a Video Studio</h3>
+               <p class="projects__description">
+                  A COMP 007 study on choosing storage for a video production studio (Scenario C).
+               </p>
+               <a href="#" class="projects__link">View <i class="ri-arrow-right-up-line"></i></a>
+            </article>
+
+            <article class="projects__card">
+               <img src="assets/img/project-3.jpg" alt="Visual arts research preview" class="projects__img">
+               <span class="projects__subtitle">Research</span>
+               <h3 class="projects__title">Reading Visual Arts Study</h3>
+               <p class="projects__description">
+                  A group research project on visual literacy, presented in a mock defense.
+               </p>
+               <a href="#" class="projects__link">View <i class="ri-arrow-right-up-line"></i></a>
+            </article>
+         </div>
+      </section>
+
+      <!--==================== CONTACT ====================-->
+      <section class="contact section" id="contact">
+         <h2 class="section__title-2"><span>Contact Me.</span></h2>
+
+         <div class="contact__container container grid">
+            <div class="contact__data">
+               <p class="contact__description-1">
+                  I will read all messages. Send me anything you want and I'll get back to you.
+               </p>
+               <p class="contact__description-2">
+                  I need your <b>Name</b> and <b>Email Address</b>, but you won't receive anything other than my reply.
+               </p>
+
+               <div class="contact__social">
+                  <p class="contact__social-description">Or reach me on my social networks</p>
+                  <!-- EDIT: your social links -->
+                  <div class="contact__social-links">
+                     <a href="https://www.facebook.com/" target="_blank" rel="noopener" class="contact__social-link" aria-label="Facebook"><i class="ri-facebook-fill"></i></a>
+                     <a href="https://www.instagram.com/" target="_blank" rel="noopener" class="contact__social-link" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+                     <a href="https://www.linkedin.com/" target="_blank" rel="noopener" class="contact__social-link" aria-label="LinkedIn"><i class="ri-linkedin-box-fill"></i></a>
+                  </div>
+               </div>
+            </div>
+
+            <form class="contact__form" id="contact-form">
+               <h3 class="contact__title">Send Me A Message</h3>
+
+               <label class="contact__label" for="user_name">First Name</label>
+               <input type="text" id="user_name" class="contact__input" placeholder="Your first name" required>
+
+               <label class="contact__label" for="user_email">Email Address</label>
+               <input type="email" id="user_email" class="contact__input" placeholder="you@example.com" required>
+
+               <label class="contact__label" for="user_subject">Subject</label>
+               <input type="text" id="user_subject" class="contact__input" placeholder="What is this about?" required>
+
+               <label class="contact__label" for="user_message">Message</label>
+               <textarea id="user_message" class="contact__input contact__message" placeholder="Write your message" required></textarea>
+
+               <button type="submit" class="button contact__button">Send Message</button>
+               <p class="contact__status" id="contact-status" role="status"></p>
+            </form>
+         </div>
+      </section>
+   </main>
+
+   <!--==================== FOOTER ====================-->
+   <footer class="footer">
+      <div class="footer__container container">
+         <ul class="footer__links">
+            <li><a href="#home" class="footer__link">Home</a></li>
+            <li><a href="#about" class="footer__link">About</a></li>
+            <li><a href="#projects" class="footer__link">Projects</a></li>
+         </ul>
+         <span class="footer__copy">
+            &#169; Carlos Gabrielle R. Moñiza. Template by <a href="https://github.com/bedimcode" target="_blank" rel="noopener">Bedimcode</a>.
+         </span>
+      </div>
+   </footer>
+
+   <!--========== SCROLL UP ==========-->
+   <a href="#" class="scrollup" id="scroll-up" aria-label="Back to top"><i class="ri-arrow-up-line"></i></a>
+
+   <!--=============== MAIN JS ===============-->
+   <script src="assets/js/main.js"></script>
+</body>
+</html>
