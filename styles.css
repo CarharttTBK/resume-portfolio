@@ -901,7 +901,7 @@ body.dark-theme {
 /* Image frames are locked to a square (1:1).
    contain = whole logo is visible, cover = fills the frame and crops the edges */
 :root {
-  --exp-fit: contain;
+  --exp-fit: cover;
 }
 
 .experience__container {
