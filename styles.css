@@ -936,7 +936,7 @@ body.dark-theme {
 .services__container.services__container--info {
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   align-items: stretch;
-  margin-top: 1.5rem;
+  margin-top: 3rem;
 }
 
 .services__description {
