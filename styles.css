@@ -951,3 +951,41 @@ body.dark-theme {
 .services__description a:hover {
   color: var(--first-color);
 }
+
+/*=============== NON-ACADEMIC PROJECTS ===============*/
+.section__subtitle {
+  text-align: center;
+  font-size: var(--small-font-size);
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--text-color-light);
+  margin: -1.25rem 0 2rem;
+}
+
+.experience__role {
+  font-weight: var(--font-medium);
+}
+
+.experience__description {
+  font-size: var(--small-font-size);
+  margin-top: .5rem;
+}
+
+.experience__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  margin-top: .75rem;
+}
+
+.experience__link {
+  display: inline-flex;
+  align-items: center;
+  column-gap: .25rem;
+  color: var(--title-color);
+  font-weight: var(--font-medium);
+}
+
+.experience__link:hover {
+  color: var(--first-color);
+}
