@@ -896,3 +896,38 @@ body.dark-theme {
   height: auto;
   aspect-ratio: 800 / 1110;
 }
+
+/*=============== EXPERIENCE ===============*/
+/* Image frames are locked to a square (1:1).
+   contain = whole logo is visible, cover = fills the frame and crops the edges */
+:root {
+  --exp-fit: contain;
+}
+
+.experience__container {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.experience__card {
+  background-color: var(--container-color);
+  padding: 1rem 1rem 1.5rem;
+  border-bottom: 3px solid var(--first-color);
+}
+
+.experience__img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: var(--exp-fit);
+  background-color: var(--body-color);
+  margin-bottom: 1rem;
+}
+
+.experience__subtitle {
+  font-size: var(--small-font-size);
+  color: var(--text-color-light);
+}
+
+.experience__title {
+  font-size: var(--h3-font-size);
+  margin-block: .25rem .5rem;
+}
