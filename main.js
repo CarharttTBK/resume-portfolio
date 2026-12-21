@@ -104,3 +104,11 @@ if (window.initCrosshair) {
     hideCursor: false        // set true to hide the normal mouse arrow
   });
 }
+
+/*=============== SCROLL ANIMATIONS ===============*/
+// Any element with data-animate in index.html gets revealed on scroll.
+// Per-element settings: data-animate-distance, -direction ("vertical" | "horizontal"), -reverse,
+// -duration, -delay, -stagger, -blur, -scale, -rotate, -tilt, -wipe ("up" | "down" | "left" | "right" | "center")
+if (window.initAnimatedContent) {
+  initAnimatedContent({ ease: "power3.out", threshold: 0.1 });
+}
