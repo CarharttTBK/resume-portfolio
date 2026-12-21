@@ -180,7 +180,7 @@
     return { revert: () => ctx.revert() };
   }
 
-  /*---------- Read settings from data-animate-* attributes ----------*/
+  /* read settings from data-animate-* attributes */
   const NUMBERS = ["distance", "duration", "initialOpacity", "scale", "blur", "rotate", "tilt",
     "threshold", "delay", "stagger", "disappearAfter", "disappearDuration"];
   const BOOLEANS = ["reverse", "animateOpacity", "once"];
