@@ -54,7 +54,7 @@
       <!--==================== HOME ====================-->
       <section class="home section" id="home">
          <div class="home__container container grid">
-            <div class="home__data">
+            <div class="home__data" data-animate data-animate-direction="horizontal" data-animate-reverse="true" data-animate-distance="60" data-animate-duration="0.9">
                <h1 class="home__name">Carlos Moñiza</h1>
                <!-- EDIT: one-line intro about you -->
                <p class="home__description">
@@ -68,7 +68,7 @@
                </a>
             </div>
 
-            <div class="home__perfil">
+            <div class="home__perfil" data-animate data-animate-direction="horizontal" data-animate-distance="60" data-animate-duration="0.9" data-animate-delay="0.15">
                <div class="home__perfil-wrapper">
                   <!-- EDIT: replace assets/home-fil.jpg with your photo -->
                   <img src="assets/home-fil.jpg" alt="Photo of Carlos Gabrielle R. Moñiza" class="home__image">
@@ -89,9 +89,9 @@
 
       <!--==================== ABOUT ====================-->
       <section class="about section" id="about">
-         <h2 class="section__title-1"><span>About Me.</span></h2>
+         <h2 class="section__title-1" data-animate data-animate-distance="40" data-animate-duration="0.7"><span>About Me.</span></h2>
 
-         <div class="about__container container grid">
+         <div class="about__container container grid" data-animate data-animate-stagger="0.15" data-animate-distance="60">
             <!-- EDIT: replace assets/about-fil.jpg -->
             <img src="assets/about-fil.jpg" alt="Carlos Gabrielle R. Moñiza" class="about__img">
 
@@ -123,9 +123,9 @@
 
       <!--==================== SKILLS & EDUCATION ====================-->
       <section class="services section" id="skills">
-         <h2 class="section__title-2"><span>Skills &amp; Education.</span></h2>
+         <h2 class="section__title-2" data-animate data-animate-distance="40" data-animate-duration="0.7"><span>Skills &amp; Education.</span></h2>
 
-         <div class="services__container container grid">
+         <div class="services__container container grid" data-animate data-animate-stagger="0.12" data-animate-distance="60">
             <article class="services__card">
                <i class="ri-graduation-cap-line"></i>
                <h3 class="services__title">Education</h3>
@@ -164,9 +164,9 @@
 
       <!--==================== PROGRAMMING EXPERIENCE ====================-->
       <section class="experience section" id="experience">
-         <h2 class="section__title-2"><span>Programming Experience.</span></h2>
+         <h2 class="section__title-2" data-animate data-animate-distance="40" data-animate-duration="0.7"><span>Programming Experience.</span></h2>
 
-         <div class="experience__container container grid">
+         <div class="experience__container container grid" data-animate data-animate-stagger="0.1" data-animate-distance="60">
             <!-- EDIT: to add more, copy one <article> block and change the image name, title and role -->
             <article class="experience__card">
                <!-- EDIT: add your image as assets/exp-shutoko.png -->
@@ -204,9 +204,9 @@
 
       <!--==================== PROJECTS ====================-->
       <section class="projects section" id="projects">
-         <h2 class="section__title-1"><span>Projects.</span></h2>
+         <h2 class="section__title-1" data-animate data-animate-distance="40" data-animate-duration="0.7"><span>Projects.</span></h2>
 
-         <div class="projects__container container grid">
+         <div class="projects__container container grid" data-animate data-animate-stagger="0.12" data-animate-distance="60">
             <!-- EDIT: replace project titles, descriptions, links and images (project-1.jpg to project-3.jpg) -->
             <article class="projects__card">
                <img src="assets/project-1.jpg" alt="Portfolio website preview" class="projects__img">
@@ -242,9 +242,9 @@
 
       <!--==================== CONTACT ====================-->
       <section class="contact section" id="contact">
-         <h2 class="section__title-2"><span>Contact Me.</span></h2>
+         <h2 class="section__title-2" data-animate data-animate-distance="40" data-animate-duration="0.7"><span>Contact Me.</span></h2>
 
-         <div class="contact__container container grid">
+         <div class="contact__container container grid" data-animate data-animate-stagger="0.15" data-animate-distance="60">
             <div class="contact__data">
                <p class="contact__description-1">
                   I will read all messages. Send me anything you want and I'll get back to you.
@@ -304,6 +304,10 @@
    <a href="#" class="scrollup" id="scroll-up" aria-label="Back to top"><i class="ri-arrow-up-line"></i></a>
 
    <!--=============== MAIN JS ===============-->
+   <!--=============== GSAP (for scroll animations) ===============-->
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+   <script src="animated-content.js"></script>
    <script src="crosshair.js"></script>
    <script src="main.js"></script>
 </body>
