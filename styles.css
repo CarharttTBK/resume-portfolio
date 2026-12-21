@@ -1,11 +1,11 @@
-/*=============== GOOGLE FONTS ===============*/
+/* google fonts */
 @import url("https://fonts.googleapis.com/css2?family=Bai+Jamjuree:wght@400;500;600;700&display=swap");
 
-/*=============== VARIABLES CSS ===============*/
+/* variables css */
 :root {
   --header-height: 3.5rem;
 
-  /*========== Colors ==========*/
+  /* colors */
   /*Color mode HSL(hue, saturation, lightness)*/
   --first-color: hsl(14, 98%, 50%);
   --black-color: hsl(0, 0%, 0%);
@@ -17,7 +17,7 @@
   --body-color: hsl(0, 0%, 87%);
   --container-color: hsl(0, 0%, 83%);
 
-  /*========== Font and typography ==========*/
+  /* font and typography */
   /*.5rem = 8px | 1rem = 16px ...*/
   --body-font: "Bai Jamjuree", sans-serif;
   --biggest-font-size: 2.5rem;
@@ -28,23 +28,23 @@
   --small-font-size: .813rem;
   --smaller-font-size: .75rem;
 
-  /*========== Font weight ==========*/
+  /* font weight */
   --font-regular: 400;
   --font-medium: 500;
   --font-semi-bold: 600;
   --font-bold: 700;
 
-  /*========== z index ==========*/
+  /* z index */
   --z-tooltip: 10;
   --z-fixed: 100;
 
-  /*========== Photo frames ==========*/
+  /* photo frames */
   /* Where the photo is anchored inside its frame: horizontal vertical.
      Lower the second number (e.g. 50% 0%) to show more of the top of the photo */
   --photo-position: 50% 15%;
 }
 
-/*========== Responsive typography ==========*/
+/* responsive typography */
 @media screen and (min-width: 1150px) {
   :root {
     --biggest-font-size: 4.5rem;
@@ -57,7 +57,7 @@
   }
 }
 
-/*=============== BASE ===============*/
+/* base */
 * {
   box-sizing: border-box;
   padding: 0;
@@ -95,8 +95,8 @@ img {
   height: auto;
 }
 
-/*=============== THEME ===============*/
-/*========== Variables Dark theme ==========*/
+/* theme */
+/* variables dark theme */
 body.dark-theme {
   --black-color: hsl(0, 0%, 95%);
   --black-color-light: hsl(0, 0%, 60%);
@@ -108,13 +108,13 @@ body.dark-theme {
   --container-color: hsl(0, 0%, 13%);
 }
 
-/*========== Color changes in some parts of the website, in dark theme ==========*/
+/* color changes in some parts of the website, in dark theme */
 .dark-theme .header,
 .dark-theme .nav__menu {
   background-color: var(--body-color);
 }
 
-/*=============== REUSABLE CSS CLASSES ===============*/
+/* reusable css classes */
 .container {
   width: min(100% - 3rem, 1120px);
   margin-inline: auto;
@@ -181,7 +181,7 @@ body.dark-theme {
   overflow: hidden; /* For animation ScrollReveal */
 }
 
-/*=============== HEADER & NAV ===============*/
+/* header & nav */
 .header {
   position: fixed;
   width: 100%;
@@ -314,7 +314,7 @@ body.dark-theme {
   text-decoration-thickness: 2px;
 }
 
-/*=============== HOME ===============*/
+/* home */
 .home {
   padding-top: 6.5rem;
 }
@@ -449,7 +449,7 @@ body.dark-theme {
   background-color: var(--first-color);
 }
 
-/*=============== BUTTON ===============*/
+/* button */
 .button {
   display: inline-block;
   background-color: var(--black-color);
@@ -483,7 +483,7 @@ body.dark-theme {
   color: var(--white-color);
 }
 
-/*=============== ABOUT ===============*/
+/* about */
 .about__container {
   row-gap: 2.5rem;
 }
@@ -515,7 +515,7 @@ body.dark-theme {
   margin-top: 2rem;
 }
 
-/*=============== SERVICES ===============*/
+/* services */
 .services__container {
   row-gap: 1.5rem;
 }
@@ -538,7 +538,7 @@ body.dark-theme {
   margin-bottom: .75rem;
 }
 
-/*=============== PROJECTS ===============*/
+/* projects */
 .projects__container {
   row-gap: 1.5rem;
 }
@@ -582,7 +582,7 @@ body.dark-theme {
   color: var(--first-color);
 }
 
-/*=============== CONTACT ===============*/
+/* contact */
 .contact__container {
   row-gap: 3rem;
 }
@@ -678,7 +678,7 @@ body.dark-theme {
   min-height: 1.2em;
 }
 
-/*=============== FOOTER ===============*/
+/* footer */
 .footer {
   padding-block: 2rem;
   margin-top: 2rem;
@@ -715,7 +715,7 @@ body.dark-theme {
   font-weight: var(--font-medium);
 }
 
-/*=============== SCROLL BAR ===============*/
+/* scroll bar */
 ::-webkit-scrollbar {
   width: .6rem;
   background-color: var(--container-color);
@@ -729,7 +729,7 @@ body.dark-theme {
   background-color: var(--text-color);
 }
 
-/*=============== SCROLL UP ===============*/
+/* scroll up */
 .scrollup {
   position: fixed;
   right: 1rem;
@@ -757,7 +757,7 @@ body.dark-theme {
   .home__scroll-button i { animation: none; }
 }
 
-/*=============== BREAKPOINTS ===============*/
+/* breakpoints */
 /* For small devices */
 @media screen and (max-width: 340px) {
   .home__image { width: 200px; height: 280px; }
@@ -884,7 +884,7 @@ body.dark-theme {
   }
 }
 
-/*=============== PHOTO SIZES ===============*/
+/* photo sizes */
 /* Frames match your photos' proportions so nothing gets cropped.
    home-fil.jpg = 800x1144, about-fil.jpg = 800x1110 */
 .home__image {
@@ -897,7 +897,7 @@ body.dark-theme {
   aspect-ratio: 800 / 1110;
 }
 
-/*=============== EXPERIENCE ===============*/
+/* experience */
 /* Image frames are locked to a square (1:1).
    contain = whole logo is visible, cover = fills the frame and crops the edges */
 :root {
@@ -930,4 +930,24 @@ body.dark-theme {
 .experience__title {
   font-size: var(--h3-font-size);
   margin-block: .25rem .5rem;
+}
+
+/* info cards */
+.services__container.services__container--info {
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  align-items: stretch;
+  margin-top: 1.5rem;
+}
+
+.services__description {
+  overflow-wrap: anywhere;
+}
+
+.services__description a {
+  color: var(--title-color);
+  font-weight: var(--font-medium);
+}
+
+.services__description a:hover {
+  color: var(--first-color);
 }
