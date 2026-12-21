@@ -1,8 +1,8 @@
-/*=============== EDIT THIS ===============*/
+/* edit this */
 // The email address that will receive messages from the contact form
-const MY_EMAIL = "your.email@example.com";
+const MY_EMAIL = "carlosmoniza20@gmail.com";
 
-/*=============== SHOW / HIDE MENU ===============*/
+/* show / hide menu */
 const navMenu = document.getElementById("nav-menu"),
       navToggle = document.getElementById("nav-toggle"),
       navClose = document.getElementById("nav-close");
@@ -15,7 +15,7 @@ document.querySelectorAll(".nav__link").forEach(link =>
   link.addEventListener("click", () => navMenu.classList.remove("show-menu"))
 );
 
-/*=============== HEADER SHADOW ===============*/
+/* header shadow */
 const header = document.getElementById("header"),
       scrollUp = document.getElementById("scroll-up");
 
@@ -25,7 +25,7 @@ function onScroll() {
   highlightActiveLink();
 }
 
-/*=============== ACTIVE LINK ON SCROLL ===============*/
+/* active link on scroll */
 const sections = document.querySelectorAll("main section[id]");
 
 function highlightActiveLink() {
@@ -41,7 +41,7 @@ function highlightActiveLink() {
 window.addEventListener("scroll", onScroll);
 onScroll();
 
-/*=============== DARK / LIGHT THEME ===============*/
+/* dark / light theme */
 const themeButton = document.getElementById("theme-button");
 const darkClass = "dark-theme", sunIcon = "ri-sun-line", moonIcon = "ri-moon-line";
 
@@ -67,7 +67,7 @@ themeButton.addEventListener("click", () => {
   saveTheme(next);
 });
 
-/*=============== CONTACT FORM (opens the visitor's email app) ===============*/
+/* contact form (opens the visitor's email app) */
 const contactForm = document.getElementById("contact-form"),
       contactStatus = document.getElementById("contact-status");
 
@@ -88,7 +88,7 @@ contactForm.addEventListener("submit", e => {
   setTimeout(() => { contactStatus.textContent = ""; }, 5000);
 });
 
-/*=============== CROSSHAIR CURSOR ===============*/
+/* crosshair cursor */
 // Settings you can change: color, thickness, opacity, lineStyle ("solid" | "dashed" | "dotted"),
 // targetEffect ("lock" | "glitch" | "none"), showCoordinates, clickPulse, hideCursor, smoothing, gap, fade
 if (window.initCrosshair) {
@@ -105,7 +105,7 @@ if (window.initCrosshair) {
   });
 }
 
-/*=============== SCROLL ANIMATIONS ===============*/
+/* scroll animations */
 // Any element with data-animate in index.html gets revealed on scroll.
 // Per-element settings: data-animate-distance, -direction ("vertical" | "horizontal"), -reverse,
 // -duration, -delay, -stagger, -blur, -scale, -rotate, -tilt, -wipe ("up" | "down" | "left" | "right" | "center")
