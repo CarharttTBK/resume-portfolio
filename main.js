@@ -87,3 +87,20 @@ contactForm.addEventListener("submit", e => {
   contactForm.reset();
   setTimeout(() => { contactStatus.textContent = ""; }, 5000);
 });
+
+/*=============== CROSSHAIR CURSOR ===============*/
+// Settings you can change: color, thickness, opacity, lineStyle ("solid" | "dashed" | "dotted"),
+// targetEffect ("lock" | "glitch" | "none"), showCoordinates, clickPulse, hideCursor, smoothing, gap, fade
+if (window.initCrosshair) {
+  initCrosshair({
+    color: "#ffffff",        // white + "difference" shows dark on light pages and light on dark pages
+    blendMode: "difference",
+    targetEffect: "lock",
+    thickness: 1,
+    opacity: 0.85,
+    smoothing: 0.35,
+    showCoordinates: true,
+    clickPulse: true,
+    hideCursor: false        // set true to hide the normal mouse arrow
+  });
+}
