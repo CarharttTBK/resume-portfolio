@@ -1012,3 +1012,34 @@ body.dark-theme {
     flex-basis: calc((100% - 4.5rem) / 4);
   }
 }
+
+/*=============== DOWNLOAD RESUME BUTTON ===============*/
+.nav__cta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.nav__link-download {
+  border: 2px solid var(--black-color);
+  color: var(--title-color);
+  padding: calc(.875rem - 2px) 1.25rem;
+  transition: background-color .3s, color .3s;
+}
+
+.nav__link-download:hover {
+  background-color: var(--black-color);
+  color: var(--white-color);
+}
+
+@media screen and (min-width: 1150px) {
+  .nav__cta {
+    flex-direction: row;
+    gap: .75rem;
+  }
+
+  .nav__list {
+    column-gap: 2rem;
+  }
+}
