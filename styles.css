@@ -989,3 +989,26 @@ body.dark-theme {
 .experience__link:hover {
   color: var(--first-color);
 }
+
+/*=============== CENTER THE LAST ROW OF EXPERIENCE CARDS ===============*/
+.experience__container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.experience__card {
+  flex: 0 0 100%;
+}
+
+@media screen and (min-width: 768px) {
+  .experience__card {
+    flex-basis: calc((100% - 1.5rem) / 2);
+  }
+}
+
+@media screen and (min-width: 1150px) {
+  .experience__card {
+    flex-basis: calc((100% - 4.5rem) / 4);
+  }
+}
